@@ -1,0 +1,31 @@
+main {
+    width: 100%;
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 1020px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .image{
+        width: 200px;
+        height: 200px;
+    }
+
+    .text-frutas {
+        font-size: 100px;
+    }
+}
+
+@media(max-width: 1020px){
+    .container{
+        flex-direction: column;
+    }
+}
